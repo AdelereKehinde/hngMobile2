@@ -31,7 +31,7 @@ To get this project up and running on your local machine, follow these steps:
 1.  ⬇️ **Clone the Repository**:
 
     ```bash
-    git clone https://github.com/Jamal-09/hng_mobile_2
+    git clone https://github.com/AdelereKehinde/hng_mobile_2
     ```
 
 2.  📂 **Navigate to Project Directory**:
@@ -84,7 +84,8 @@ Once the dependencies are installed, you can start the Expo development server:
 
 Connect with me:
 
-- 📧 Email: napg.adekunle@gmail.com
-- 🌈 Slack: Jamal-09
+- 📧 Email: adelerekehinde01@gmail.com
+- 🌈 Slack: AdelereK
 
-### Built with 💻 & ❤️ by Jamal
+### Built with 💻 & ❤️ by Kehinde
+
